@@ -10,7 +10,7 @@ Building practical offensive/defensive systems for the **Autonomous AI Agent** e
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| **[PhantomGrid｜幻影矩阵](https://github.com/Emphir0th/-PhantomGrid)** | Anti-AI Active Defense & SOC Honeypot | 4-stage defense loop (`Detection → Deception → Active Countermeasure → SOC`), JS route graph poisoning, HS256 Canary JWT tracking, KV-Cache bloat + streaming tarpit, bilingual offline Cyber-SOC UI; supports **Standalone VPS / Nginx Sidecar / Inline Proxy** |
+| **[PhantomGrid｜幻影矩阵](https://github.com/Emphir0th/PhantomGrid)** | Anti-AI Active Defense & SOC Honeypot | 4-stage defense loop (`Detection → Deception → Active Countermeasure → SOC`), JS route graph poisoning, HS256 Canary JWT tracking, KV-Cache bloat + streaming tarpit, bilingual offline Cyber-SOC UI; supports **Standalone VPS / Nginx Sidecar / Inline Proxy** |
 | **[FinGuard Agent](https://github.com/Emphir0th/finguard-agent)** | AI Agent Security & Compliance Gateway | Enterprise Financial & Government AI Agent gateway featuring Pre-Retrieval RBAC RAG, Bidirectional PII Masking, Dual-Layer Prompt Injection Guard, Data-Stay-Local Lock & FastMCP |
 | **[ARTEX](https://github.com/Emphir0th/ARTEX)** | Autonomous AI Pentesting (Fork / Lab) | Multi-agent LLM autonomous penetration testing system (`Go + Next.js`) used for red/blue adversarial evaluation against active AI defense systems |
 
